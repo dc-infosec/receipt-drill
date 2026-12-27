@@ -1,0 +1,231 @@
+{
+  "after": {
+    "available": 4,
+    "integrity": "ok",
+    "open": false,
+    "receipts": {
+      "R1": 2,
+      "R2": 3,
+      "R3": 1
+    },
+    "reservations": {
+      "R1": 2,
+      "R2": 3,
+      "R3": 1
+    },
+    "run": "18f4b01f53a631e3"
+  },
+  "base": "7b972c893ab9ed08",
+  "branches": [
+    {
+      "boot": "ff7215242c68e8d4",
+      "checks": [
+        {
+          "available": 10,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {},
+          "run": "18f4b01f53a631e3"
+        }
+      ],
+      "disk": "d2691d87e920cf2e",
+      "name": "early-check",
+      "parent": "ff6a13c454ce5b52",
+      "probe_s": 6.9192
+    },
+    {
+      "boot": "0b3f18cbea6236d4",
+      "checks": [
+        {
+          "available": 10,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {},
+          "run": "18f4b01f53a631e3"
+        },
+        {
+          "available": 8,
+          "inserted": [
+            "R1"
+          ],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {
+            "R1": 2
+          },
+          "run": "18f4b01f53a631e3"
+        },
+        {
+          "available": 8,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {
+            "R1": 2
+          },
+          "run": "18f4b01f53a631e3"
+        },
+        {
+          "available": 8,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {
+            "R1": 2
+          },
+          "run": "18f4b01f53a631e3"
+        }
+      ],
+      "disk": "caefef2bbf90b094",
+      "name": "early-heal",
+      "parent": "ff6a13c454ce5b52",
+      "probe_s": 6.703
+    },
+    {
+      "boot": "611bb5733390cae3",
+      "checks": [
+        {
+          "available": 10,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {},
+          "run": "18f4b01f53a631e3"
+        }
+      ],
+      "disk": "4bdf9fb57c7ef415",
+      "name": "early-repeat",
+      "parent": "ff6a13c454ce5b52",
+      "probe_s": 6.9454
+    },
+    {
+      "boot": "3817903bdeb6e4c8",
+      "checks": [
+        {
+          "available": 8,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2
+          },
+          "reservations": {
+            "R1": 2
+          },
+          "run": "18f4b01f53a631e3"
+        }
+      ],
+      "disk": "4f9f3ae77b6290bb",
+      "name": "settled-check",
+      "parent": "2c00c7c7de23e335",
+      "probe_s": 6.9015
+    },
+    {
+      "boot": "90b3c9f1d0a9772d",
+      "checks": [
+        {
+          "available": 5,
+          "inserted": [],
+          "integrity": "ok",
+          "open": false,
+          "receipts": {
+            "R1": 2,
+            "R2": 3
+          },
+          "reservations": {
+            "R1": 2,
+            "R2": 3
+          },
+          "run": "18f4b01f53a631e3"
+        }
+      ],
+      "disk": "73d4907b32b0d63d",
+      "name": "ordered-check",
+      "parent": "6ed991300eff821b",
+      "probe_s": 6.7098
+    }
+  ],
+  "cuts": [
+    {
+      "frozen": "ff6a13c454ce5b52",
+      "live": {
+        "available": 8,
+        "integrity": "ok",
+        "open": true,
+        "receipts": {
+          "R1": 2
+        },
+        "reservations": {
+          "R1": 2
+        },
+        "run": "18f4b01f53a631e3"
+      },
+      "point": "d0071f4860686496",
+      "ready_s": 0.6288,
+      "stage": "early"
+    },
+    {
+      "frozen": "2c00c7c7de23e335",
+      "live": {
+        "available": 8,
+        "integrity": "ok",
+        "open": false,
+        "receipts": {
+          "R1": 2
+        },
+        "reservations": {
+          "R1": 2
+        },
+        "run": "18f4b01f53a631e3"
+      },
+      "point": "21dd02abdb6f3c03",
+      "ready_s": 0.4018,
+      "stage": "settled"
+    },
+    {
+      "frozen": "6ed991300eff821b",
+      "live": {
+        "available": 5,
+        "integrity": "ok",
+        "open": false,
+        "receipts": {
+          "R1": 2,
+          "R2": 3
+        },
+        "reservations": {
+          "R1": 2,
+          "R2": 3
+        },
+        "run": "18f4b01f53a631e3"
+      },
+      "point": "26286012eae1cd8f",
+      "ready_s": 0.3618,
+      "stage": "ordered"
+    }
+  ],
+  "run": "18f4b01f53a631e3",
+  "schema": "receipt-drill-1",
+  "seconds": 60.0534,
+  "source_boot": "80f420d7b2c00908",
+  "source_disk": "4043bd747af5159d"
+}
